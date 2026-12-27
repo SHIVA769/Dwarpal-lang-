@@ -20,7 +20,14 @@ npm install
 npm start -- examples/hello.my
 npm test
 ```
+## Try it
+```
+npm install
+npm run demo
+npm test
+```
 
+The demo installs a package, approves it, then shows a sneaky update being blocked.
 ## Status
 Early prototype. Do not use it to run untrusted code in production.
 It has not had an outside security review.
