@@ -1,0 +1,1 @@
+import { double } from "./lib.my"; function main() permits none { print(double(21)); }

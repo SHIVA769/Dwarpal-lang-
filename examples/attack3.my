@@ -1,0 +1,1 @@
+function helper() permits fs.read("./data") { return readFile("./data/notes.txt"); } function main() permits none { print(helper()); }

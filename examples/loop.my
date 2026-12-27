@@ -1,0 +1,1 @@
+function main() permits none { let i = 1; while (i <= 5) { if (i % 2 == 0) { print("even"); } else { print("odd"); } i = i + 1; } }
