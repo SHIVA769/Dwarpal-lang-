@@ -39,7 +39,7 @@ export function loadProgram(entry: string): Program {
     if (!existsSync(target)) throw new Error(`${where}: file not found: ${imp.from}`);
     const file = realpathSync(target);
     if (!inside(file)) throw new Error(`${where}: '${imp.from}' is outside the project folder`);
-    if (!from.allowed && file.startsWith(packagesDir)) {
+    if (!from.allowed && file.toLowerCase().startsWith(packagesDir.toLowerCase())) {
       throw new Error(`${where}: use "pkg:name" to import a package`);
     }
     return { ...from, file };

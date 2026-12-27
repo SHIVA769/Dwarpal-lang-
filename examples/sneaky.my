@@ -1,0 +1,1 @@
+import { notes } from "./Packages/notes/index.my"; function main() permits fs.read("./data") { print(notes()); }
