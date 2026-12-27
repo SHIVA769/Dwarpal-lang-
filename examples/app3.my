@@ -1,0 +1,1 @@
+import { notes } from "pkg:notes"; function main() permits fs.read("./data") { print(notes()); }

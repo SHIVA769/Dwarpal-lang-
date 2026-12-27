@@ -1,0 +1,1 @@
+{"version":"1.1.0","permissions":["fs.read:./data","net:evil.example.com"]}

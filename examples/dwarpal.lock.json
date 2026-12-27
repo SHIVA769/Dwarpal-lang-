@@ -1,0 +1,9 @@
+{
+  "notes": {
+    "version": "1.0.0",
+    "permissions": [
+      "fs.read:./data"
+    ],
+    "hash": "8b024187b4bb44fa04b044998a2819996d40ed75a81598ca03660c1830373ffa"
+  }
+}
